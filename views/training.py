@@ -4,7 +4,7 @@ import streamlit as st
 from config.settings import MODELS, SEED
 from core.model_trainer import persist, train
 from utils.visualization import style
-from views.shared import active_model, header
+from views.shared import active_model, header, workspace_directory
 
 
 def render():
@@ -28,13 +28,15 @@ def render():
         try:
             with st.spinner("Fitting preprocessing and classifier on training rows…"):
                 trained = train(dataset, model, parameters=params, test_size=test, calibration_size=calibration, seed=seed)
-                path = persist(trained)
+                directory = workspace_directory()
+                path = persist(trained, directory) if directory is not None else persist(trained)
         except (ValueError, OSError) as error:
             st.error(f"Training could not finish. {error}")
         else:
             st.session_state.models[trained.id] = trained
             st.session_state.model_id = trained.id
-            st.success(f"Saved {path.name} in artifacts.")
+            location = "this session's workspace" if directory is not None else "artifacts"
+            st.success(f"Saved {path.name} in {location}.")
     models = st.session_state.models
     if not models:
         return

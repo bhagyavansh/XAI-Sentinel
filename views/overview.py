@@ -1,16 +1,15 @@
 import streamlit as st
 
 from config.settings import COMPONENTS
-from utils.storage import history
 from utils.visualization import category_chart, gauge
-from views.shared import active_model, header
+from views.shared import active_model, header, workspace_history
 
 
 def render():
     header("Explanation reliability", "XAI-Sentinel evaluates how feature attributions behave under controlled tests.")
     data = st.session_state.dataset
     trained = active_model()
-    rows = [row for row in history() if row["fingerprint"] == data.fingerprint
+    rows = [row for row in workspace_history() if row["fingerprint"] == data.fingerprint
             and row["control"] == "genuine" and row["partition"] in ("test", "manual")
             and (trained is None or row["model_id"] == trained.id)]
     recent = rows[0] if rows else None

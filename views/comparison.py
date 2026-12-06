@@ -4,9 +4,8 @@ import streamlit as st
 from config.settings import COMPONENTS, METHODS, SEED
 from core.integrity_engine import evaluate
 from utils.comparison import study_key, summary, variants
-from utils.storage import history, save
 from utils.visualization import STATUS, style
-from views.shared import explainer, header
+from views.shared import explainer, header, save_workspace_results, workspace_history
 
 
 def render():
@@ -37,14 +36,14 @@ def render():
                                     records.append(evaluate(engine, row, method, sample_id=str(row_id),
                                                             target=int(trained.dataset.labels[row_id])))
                             progress.progress((index + 1) / len(selected), text=f"Evaluated {trained.model}")
-                        save(records)
+                        save_workspace_results(records)
                         st.success(f"Saved {len(records)} matching evaluations with observed labels as targets.")
                     except (ValueError, RuntimeError, OSError) as error:
                         st.error(str(error))
                     finally:
                         progress.empty()
     groups = {}
-    for record in history():
+    for record in workspace_history():
         if record["partition"] == "test" and record["control"] == "genuine":
             groups.setdefault(study_key(record), []).append(record)
     if not groups:

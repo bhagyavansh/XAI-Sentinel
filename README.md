@@ -91,6 +91,12 @@ The EIS rows use complete assessments only and give coverage in parentheses. Two
 - [Limitations and future research](docs/limitations.md)
 - [Viva questions and answers](docs/viva_guide.md)
 
+## Deploy to Streamlit Community Cloud
+
+Sign in to [Streamlit Community Cloud](https://share.streamlit.io/) and connect your GitHub account. Create an app with repository `bhagyavansh/XAI-Sentinel`, branch `main` and entry point `cloud_app.py`. Use Python 3.12 in Advanced settings. The app needs no secrets. [Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+
+The cloud entry point keeps model files, uploads and history separate for each browser session. Download any results you want to keep before ending your session. The local entry point `app.py` uses persistent local SQLite history.
+
 ## Docker
 
 ```powershell

@@ -4,9 +4,8 @@ import streamlit as st
 
 from config.settings import COMPONENTS, SEED
 from core.integrity_engine import Protocol, evaluate
-from utils.storage import save
 from utils.visualization import style
-from views.shared import explainer, header, report
+from views.shared import explainer, header, report, save_workspace_results
 
 
 def render():
@@ -43,7 +42,7 @@ def render():
                         engine, studio["x"], method, sample_id=sample.sample_id, target=studio["target"],
                         config=Protocol(seed=seed), weights=weights, thresholds=(verify, trust),
                         partition=studio["partition"]))
-                save(records)
+                save_workspace_results(records)
                 st.session_state.assessment = records
                 st.success("Saved the assessment to Experiment History.")
             except (ValueError, RuntimeError, OSError) as error:

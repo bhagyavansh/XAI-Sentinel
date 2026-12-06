@@ -9,8 +9,8 @@ from views.shared import header
 
 
 @st.cache_data(max_entries=4)
-def loaded(name, contents=None):
-    return benchmark(name) if contents is None else read_csv(contents)
+def loaded(name):
+    return benchmark(name)
 
 
 def render():
@@ -23,7 +23,14 @@ def render():
             return
         name, contents = file.name, file.getvalue()
     try:
-        frame = loaded(source, contents)
+        if contents is None:
+            frame = loaded(source)
+        else:
+            uploaded = st.session_state.get("uploaded_frame")
+            if uploaded is None or uploaded[0] != contents:
+                uploaded = (contents, read_csv(contents))
+                st.session_state.uploaded_frame = uploaded
+            frame = uploaded[1]
     except (ValueError, UnicodeError, pd.errors.ParserError) as error:
         st.error(str(error))
         return

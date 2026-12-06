@@ -5,9 +5,8 @@ import streamlit as st
 from config.settings import METHODS, SEED
 from core.integrity_engine import Protocol, evaluate
 from core.prediction import original_units
-from utils.storage import save
 from utils.visualization import signed, style
-from views.shared import explainer, header, report
+from views.shared import explainer, header, report, save_workspace_results
 
 
 def render():
@@ -40,7 +39,7 @@ def render():
                 records = [evaluate(engine, studio["x"], method, **options)]
                 if shuffle:
                     records.append(evaluate(engine, studio["x"], method, control=True, **options))
-                save(records)
+                save_workspace_results(records)
                 st.session_state.lab_results = records
         except (ValueError, RuntimeError, OSError) as error:
             st.error(str(error))

@@ -1,14 +1,32 @@
+from pathlib import Path
+
 import pandas as pd
 import streamlit as st
 
 from config.settings import COMPONENTS, METHODS
 from core.explanations import Explainers
+from utils.storage import history, save
 from utils.visualization import gauge, radar, signed
 
 
 def header(title, description):
     st.title(title)
     st.caption(description)
+
+
+def workspace_directory():
+    workspace = st.session_state.get("cloud_workspace")
+    return Path(workspace.name) if workspace is not None else None
+
+
+def workspace_history():
+    directory = workspace_directory()
+    return history(directory / "history.sqlite3" if directory is not None else None)
+
+
+def save_workspace_results(results):
+    directory = workspace_directory()
+    save(results, directory / "history.sqlite3" if directory is not None else None)
 
 
 def active_model():

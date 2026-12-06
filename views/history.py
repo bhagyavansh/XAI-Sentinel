@@ -2,13 +2,12 @@ import pandas as pd
 import streamlit as st
 
 from utils.export import csv_export, json_export
-from utils.storage import history
-from views.shared import header, report
+from views.shared import header, report, workspace_history
 
 
 def render():
     header("Experiment History", "Filter, inspect, and export evaluations saved in local SQLite.")
-    rows = history()
+    rows = workspace_history()
     if not rows:
         st.info("Completed assessments and lab experiments will appear here.")
         return
