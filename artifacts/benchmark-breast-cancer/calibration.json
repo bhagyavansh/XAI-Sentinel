@@ -1,0 +1,423 @@
+{
+  "paired": 34,
+  "false_trust_limit": 0.1,
+  "verify": 62.043816026681995,
+  "trust": 83.50692697461584,
+  "table": [
+    {
+      "cut": 0.0,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 1.0,
+      "balanced_accuracy": 0.5
+    },
+    {
+      "cut": 17.4981860701496,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.9705882352941176,
+      "balanced_accuracy": 0.5147058823529411
+    },
+    {
+      "cut": 20.063438595529092,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.9411764705882353,
+      "balanced_accuracy": 0.5294117647058824
+    },
+    {
+      "cut": 22.076544111199286,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.9117647058823529,
+      "balanced_accuracy": 0.5441176470588236
+    },
+    {
+      "cut": 22.919956860366124,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.8823529411764706,
+      "balanced_accuracy": 0.5588235294117647
+    },
+    {
+      "cut": 23.302677218689713,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.8529411764705882,
+      "balanced_accuracy": 0.5735294117647058
+    },
+    {
+      "cut": 23.98541932571956,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.8235294117647058,
+      "balanced_accuracy": 0.5882352941176471
+    },
+    {
+      "cut": 25.388614174466646,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.7941176470588235,
+      "balanced_accuracy": 0.6029411764705883
+    },
+    {
+      "cut": 27.15839037441966,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.7647058823529411,
+      "balanced_accuracy": 0.6176470588235294
+    },
+    {
+      "cut": 28.24523890976007,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.7352941176470589,
+      "balanced_accuracy": 0.6323529411764706
+    },
+    {
+      "cut": 29.011730568311584,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.7058823529411765,
+      "balanced_accuracy": 0.6470588235294117
+    },
+    {
+      "cut": 29.693140959688222,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.6764705882352942,
+      "balanced_accuracy": 0.6617647058823529
+    },
+    {
+      "cut": 30.045168431280178,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.6470588235294118,
+      "balanced_accuracy": 0.6764705882352942
+    },
+    {
+      "cut": 30.389797253235045,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.6176470588235294,
+      "balanced_accuracy": 0.6911764705882353
+    },
+    {
+      "cut": 30.554144358475302,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.5882352941176471,
+      "balanced_accuracy": 0.7058823529411764
+    },
+    {
+      "cut": 30.804945212966054,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.5588235294117647,
+      "balanced_accuracy": 0.7205882352941176
+    },
+    {
+      "cut": 30.966619044463826,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.5294117647058824,
+      "balanced_accuracy": 0.7352941176470589
+    },
+    {
+      "cut": 31.190072656583425,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.5,
+      "balanced_accuracy": 0.75
+    },
+    {
+      "cut": 31.415500384146853,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.47058823529411764,
+      "balanced_accuracy": 0.7647058823529411
+    },
+    {
+      "cut": 31.8272412103236,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.4411764705882353,
+      "balanced_accuracy": 0.7794117647058824
+    },
+    {
+      "cut": 32.29342044331557,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.4117647058823529,
+      "balanced_accuracy": 0.7941176470588236
+    },
+    {
+      "cut": 32.647100002610124,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.38235294117647056,
+      "balanced_accuracy": 0.8088235294117647
+    },
+    {
+      "cut": 33.14786522970975,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.35294117647058826,
+      "balanced_accuracy": 0.8235294117647058
+    },
+    {
+      "cut": 33.720876339821984,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.3235294117647059,
+      "balanced_accuracy": 0.8382352941176471
+    },
+    {
+      "cut": 34.64298701036644,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.29411764705882354,
+      "balanced_accuracy": 0.8529411764705882
+    },
+    {
+      "cut": 35.372334092590286,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.2647058823529412,
+      "balanced_accuracy": 0.8676470588235294
+    },
+    {
+      "cut": 35.58266000449801,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.23529411764705882,
+      "balanced_accuracy": 0.8823529411764706
+    },
+    {
+      "cut": 35.85228087765189,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.20588235294117646,
+      "balanced_accuracy": 0.8970588235294118
+    },
+    {
+      "cut": 36.47561645105893,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.17647058823529413,
+      "balanced_accuracy": 0.9117647058823529
+    },
+    {
+      "cut": 37.086364067650265,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.14705882352941177,
+      "balanced_accuracy": 0.9264705882352942
+    },
+    {
+      "cut": 37.266552419536296,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.11764705882352941,
+      "balanced_accuracy": 0.9411764705882353
+    },
+    {
+      "cut": 37.37379015357813,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.08823529411764706,
+      "balanced_accuracy": 0.9558823529411765
+    },
+    {
+      "cut": 38.15130195995704,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.058823529411764705,
+      "balanced_accuracy": 0.9705882352941176
+    },
+    {
+      "cut": 40.24915853923085,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.029411764705882353,
+      "balanced_accuracy": 0.9852941176470589
+    },
+    {
+      "cut": 62.043816026681995,
+      "genuine_pass_rate": 1.0,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 1.0
+    },
+    {
+      "cut": 83.50692697461584,
+      "genuine_pass_rate": 0.9705882352941176,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.9852941176470589
+    },
+    {
+      "cut": 84.74661274481795,
+      "genuine_pass_rate": 0.9411764705882353,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.9705882352941176
+    },
+    {
+      "cut": 85.45212756267097,
+      "genuine_pass_rate": 0.9117647058823529,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.9558823529411764
+    },
+    {
+      "cut": 86.19835067999733,
+      "genuine_pass_rate": 0.8823529411764706,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.9411764705882353
+    },
+    {
+      "cut": 86.75954051953052,
+      "genuine_pass_rate": 0.8529411764705882,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.9264705882352942
+    },
+    {
+      "cut": 87.29120108479786,
+      "genuine_pass_rate": 0.8235294117647058,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.9117647058823529
+    },
+    {
+      "cut": 87.7134974046365,
+      "genuine_pass_rate": 0.7941176470588235,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8970588235294117
+    },
+    {
+      "cut": 88.00453694918988,
+      "genuine_pass_rate": 0.7647058823529411,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8823529411764706
+    },
+    {
+      "cut": 88.14109596782698,
+      "genuine_pass_rate": 0.7352941176470589,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8676470588235294
+    },
+    {
+      "cut": 88.64683528649073,
+      "genuine_pass_rate": 0.7058823529411765,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8529411764705883
+    },
+    {
+      "cut": 89.07333818646539,
+      "genuine_pass_rate": 0.6764705882352942,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8382352941176471
+    },
+    {
+      "cut": 89.14128356810198,
+      "genuine_pass_rate": 0.6470588235294118,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8235294117647058
+    },
+    {
+      "cut": 89.27191326658279,
+      "genuine_pass_rate": 0.6176470588235294,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.8088235294117647
+    },
+    {
+      "cut": 89.41714581322522,
+      "genuine_pass_rate": 0.5882352941176471,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.7941176470588236
+    },
+    {
+      "cut": 89.53721332549867,
+      "genuine_pass_rate": 0.5588235294117647,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.7794117647058824
+    },
+    {
+      "cut": 89.9186015466436,
+      "genuine_pass_rate": 0.5294117647058824,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.7647058823529411
+    },
+    {
+      "cut": 90.29184208322795,
+      "genuine_pass_rate": 0.5,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.75
+    },
+    {
+      "cut": 90.40989270912361,
+      "genuine_pass_rate": 0.47058823529411764,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.7352941176470589
+    },
+    {
+      "cut": 91.03916597478334,
+      "genuine_pass_rate": 0.4411764705882353,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.7205882352941176
+    },
+    {
+      "cut": 91.70437690870054,
+      "genuine_pass_rate": 0.4117647058823529,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.7058823529411764
+    },
+    {
+      "cut": 91.88214766628732,
+      "genuine_pass_rate": 0.38235294117647056,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6911764705882353
+    },
+    {
+      "cut": 92.06314620078658,
+      "genuine_pass_rate": 0.35294117647058826,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6764705882352942
+    },
+    {
+      "cut": 92.25828218146916,
+      "genuine_pass_rate": 0.3235294117647059,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6617647058823529
+    },
+    {
+      "cut": 92.5448233388778,
+      "genuine_pass_rate": 0.29411764705882354,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6470588235294118
+    },
+    {
+      "cut": 92.81797763763004,
+      "genuine_pass_rate": 0.2647058823529412,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6323529411764706
+    },
+    {
+      "cut": 92.91822165218721,
+      "genuine_pass_rate": 0.23529411764705882,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6176470588235294
+    },
+    {
+      "cut": 92.9588421266848,
+      "genuine_pass_rate": 0.20588235294117646,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.6029411764705882
+    },
+    {
+      "cut": 93.17814421779539,
+      "genuine_pass_rate": 0.17647058823529413,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5882352941176471
+    },
+    {
+      "cut": 93.48038896685281,
+      "genuine_pass_rate": 0.14705882352941177,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5735294117647058
+    },
+    {
+      "cut": 93.70417812425273,
+      "genuine_pass_rate": 0.11764705882352941,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5588235294117647
+    },
+    {
+      "cut": 93.92535469155519,
+      "genuine_pass_rate": 0.08823529411764706,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5441176470588235
+    },
+    {
+      "cut": 94.18523206801628,
+      "genuine_pass_rate": 0.058823529411764705,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5294117647058824
+    },
+    {
+      "cut": 94.87734682696859,
+      "genuine_pass_rate": 0.029411764705882353,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5147058823529411
+    },
+    {
+      "cut": 100.0,
+      "genuine_pass_rate": 0.0,
+      "shuffled_pass_rate": 0.0,
+      "balanced_accuracy": 0.5
+    }
+  ],
+  "status": "Exploratory paired-control cutoffs"
+}

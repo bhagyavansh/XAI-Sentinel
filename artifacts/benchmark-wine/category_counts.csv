@@ -1,0 +1,25 @@
+partition,model,method,control,INCOMPLETE,TRUST,UNRELIABLE
+calibration,Logistic Regression,LIME,genuine,0,6,0
+calibration,Logistic Regression,LIME,shuffled attributions,0,0,6
+calibration,Logistic Regression,SHAP,genuine,0,6,0
+calibration,Logistic Regression,SHAP,shuffled attributions,0,0,6
+calibration,Random Forest,LIME,genuine,3,3,0
+calibration,Random Forest,LIME,shuffled attributions,3,0,3
+calibration,Random Forest,SHAP,genuine,3,3,0
+calibration,Random Forest,SHAP,shuffled attributions,3,0,3
+calibration,XGBoost,LIME,genuine,1,5,0
+calibration,XGBoost,LIME,shuffled attributions,1,0,5
+calibration,XGBoost,SHAP,genuine,1,5,0
+calibration,XGBoost,SHAP,shuffled attributions,1,0,5
+test,Logistic Regression,LIME,genuine,1,5,0
+test,Logistic Regression,LIME,shuffled attributions,1,0,5
+test,Logistic Regression,SHAP,genuine,1,5,0
+test,Logistic Regression,SHAP,shuffled attributions,1,0,5
+test,Random Forest,LIME,genuine,0,6,0
+test,Random Forest,LIME,shuffled attributions,0,0,6
+test,Random Forest,SHAP,genuine,0,6,0
+test,Random Forest,SHAP,shuffled attributions,0,0,6
+test,XGBoost,LIME,genuine,1,5,0
+test,XGBoost,LIME,shuffled attributions,1,0,5
+test,XGBoost,SHAP,genuine,1,5,0
+test,XGBoost,SHAP,shuffled attributions,1,0,5

@@ -1,0 +1,721 @@
+model,method,sample,control,target,scenario,verify,trust,eis,category
+Logistic Regression,SHAP,10,genuine,class_0,equal,60.0,80.0,94.6856599212944,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,emphasize Fidelity,60.0,80.0,93.67908010580595,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,emphasize Stability,60.0,80.0,95.87617903810508,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,emphasize Consistency,60.0,80.0,92.58293798739633,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,emphasize Robustness,60.0,80.0,95.27585753419378,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,96.0142449409708,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,provisional,60.0,80.0,94.6856599212944,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,lower,55.0,75.0,94.6856599212944,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,higher,65.0,85.0,94.6856599212944,TRUST
+Logistic Regression,SHAP,10,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,94.6856599212944,TRUST
+Logistic Regression,SHAP,10,shuffled attributions,class_0,equal,60.0,80.0,29.061838584954113,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,30.244181136517785,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,emphasize Stability,60.0,80.0,33.65916551181051,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,30.07858228658142,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,29.530885051145262,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,21.796378938715584,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,provisional,60.0,80.0,29.061838584954113,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,lower,55.0,75.0,29.061838584954113,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,higher,65.0,85.0,29.061838584954113,UNRELIABLE
+Logistic Regression,SHAP,10,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,29.061838584954113,UNRELIABLE
+Logistic Regression,LIME,10,genuine,class_0,equal,60.0,80.0,93.00688230596357,TRUST
+Logistic Regression,LIME,10,genuine,class_0,emphasize Fidelity,60.0,80.0,91.1837331580441,TRUST
+Logistic Regression,LIME,10,genuine,class_0,emphasize Stability,60.0,80.0,94.70029010550059,TRUST
+Logistic Regression,LIME,10,genuine,class_0,emphasize Consistency,60.0,80.0,89.89454051209233,TRUST
+Logistic Regression,LIME,10,genuine,class_0,emphasize Robustness,60.0,80.0,94.50068602470812,TRUST
+Logistic Regression,LIME,10,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,94.75516172947268,TRUST
+Logistic Regression,LIME,10,genuine,class_0,provisional,60.0,80.0,93.00688230596357,TRUST
+Logistic Regression,LIME,10,genuine,class_0,lower,55.0,75.0,93.00688230596357,TRUST
+Logistic Regression,LIME,10,genuine,class_0,higher,65.0,85.0,93.00688230596357,TRUST
+Logistic Regression,LIME,10,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,93.00688230596357,TRUST
+Logistic Regression,LIME,10,shuffled attributions,class_0,equal,60.0,80.0,29.678667809132637,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,32.69856129640992,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,emphasize Stability,60.0,80.0,32.347433111016635,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,29.62757632308636,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,31.460767458300786,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,22.25900085684947,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,provisional,60.0,80.0,29.678667809132637,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,lower,55.0,75.0,29.678667809132637,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,higher,65.0,85.0,29.678667809132637,UNRELIABLE
+Logistic Regression,LIME,10,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,29.678667809132637,UNRELIABLE
+Logistic Regression,SHAP,100,genuine,class_1,equal,60.0,80.0,91.20476492450386,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,emphasize Fidelity,60.0,80.0,90.31291435271854,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,emphasize Stability,60.0,80.0,93.22359023415898,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,emphasize Consistency,60.0,80.0,86.69067441905496,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,emphasize Robustness,60.0,80.0,92.39307192320888,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,93.40357369337788,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,provisional,60.0,80.0,91.20476492450386,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,lower,55.0,75.0,91.20476492450386,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,higher,65.0,85.0,91.20476492450386,TRUST
+Logistic Regression,SHAP,100,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,91.20476492450386,TRUST
+Logistic Regression,SHAP,100,shuffled attributions,class_1,equal,60.0,80.0,32.74719258978029,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,44.68402081596159,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,emphasize Stability,60.0,80.0,30.631246894739494,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,32.70972390871372,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,31.150576887151416,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,24.560394442335216,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,provisional,60.0,80.0,32.74719258978029,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,lower,55.0,75.0,32.74719258978029,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,higher,65.0,85.0,32.74719258978029,UNRELIABLE
+Logistic Regression,SHAP,100,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,32.74719258978029,UNRELIABLE
+Logistic Regression,LIME,100,genuine,class_1,equal,60.0,80.0,94.37397137188664,TRUST
+Logistic Regression,LIME,100,genuine,class_1,emphasize Fidelity,60.0,80.0,91.93432468276113,TRUST
+Logistic Regression,LIME,100,genuine,class_1,emphasize Stability,60.0,80.0,95.74837426708186,TRUST
+Logistic Regression,LIME,100,genuine,class_1,emphasize Consistency,60.0,80.0,92.75233445888226,TRUST
+Logistic Regression,LIME,100,genuine,class_1,emphasize Robustness,60.0,80.0,95.65434492179297,TRUST
+Logistic Regression,LIME,100,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,95.78047852891498,TRUST
+Logistic Regression,LIME,100,genuine,class_1,provisional,60.0,80.0,94.37397137188664,TRUST
+Logistic Regression,LIME,100,genuine,class_1,lower,55.0,75.0,94.37397137188664,TRUST
+Logistic Regression,LIME,100,genuine,class_1,higher,65.0,85.0,94.37397137188664,TRUST
+Logistic Regression,LIME,100,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,94.37397137188664,TRUST
+Logistic Regression,LIME,100,shuffled attributions,class_1,equal,60.0,80.0,28.968090725248608,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,36.14914496701338,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,emphasize Stability,60.0,80.0,28.539065216755954,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,27.835874713028748,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,30.590300685508492,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,21.726068043936454,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,provisional,60.0,80.0,28.968090725248608,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,lower,55.0,75.0,28.968090725248608,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,higher,65.0,85.0,28.968090725248608,UNRELIABLE
+Logistic Regression,LIME,100,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,28.968090725248608,UNRELIABLE
+Logistic Regression,SHAP,176,genuine,class_2,equal,60.0,80.0,90.50999429944909,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,emphasize Fidelity,60.0,80.0,86.70117704326815,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,emphasize Stability,60.0,80.0,92.73224130834106,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,emphasize Consistency,60.0,80.0,88.29050000953423,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,emphasize Robustness,60.0,80.0,91.9435574115152,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,92.88249572458682,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,provisional,60.0,80.0,90.50999429944909,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,lower,55.0,75.0,90.50999429944909,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,higher,65.0,85.0,90.50999429944909,TRUST
+Logistic Regression,SHAP,176,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,90.50999429944909,TRUST
+Logistic Regression,SHAP,176,shuffled attributions,class_2,equal,60.0,80.0,37.17177296606322,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,41.47773082344851,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,emphasize Stability,60.0,80.0,40.519613232398896,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,37.00466895366266,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,38.97802209625861,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,27.878829724547412,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,provisional,60.0,80.0,37.17177296606322,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,lower,55.0,75.0,37.17177296606322,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,higher,65.0,85.0,37.17177296606322,UNRELIABLE
+Logistic Regression,SHAP,176,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,37.17177296606322,UNRELIABLE
+Logistic Regression,LIME,176,genuine,class_2,equal,60.0,80.0,94.52030935611732,TRUST
+Logistic Regression,LIME,176,genuine,class_2,emphasize Fidelity,60.0,80.0,92.31880344565943,TRUST
+Logistic Regression,LIME,176,genuine,class_2,emphasize Stability,60.0,80.0,95.80872743222291,TRUST
+Logistic Regression,LIME,176,genuine,class_2,emphasize Consistency,60.0,80.0,92.91458003351529,TRUST
+Logistic Regression,LIME,176,genuine,class_2,emphasize Robustness,60.0,80.0,95.669203852101,TRUST
+Logistic Regression,LIME,176,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,95.890232017088,TRUST
+Logistic Regression,LIME,176,genuine,class_2,provisional,60.0,80.0,94.52030935611732,TRUST
+Logistic Regression,LIME,176,genuine,class_2,lower,55.0,75.0,94.52030935611732,TRUST
+Logistic Regression,LIME,176,genuine,class_2,higher,65.0,85.0,94.52030935611732,TRUST
+Logistic Regression,LIME,176,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,94.52030935611732,TRUST
+Logistic Regression,LIME,176,shuffled attributions,class_2,equal,60.0,80.0,31.424625574934055,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,36.68660104933241,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,emphasize Stability,60.0,80.0,33.32572061760367,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,30.745916735483103,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,32.79642029105055,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,23.56846918120054,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,provisional,60.0,80.0,31.424625574934055,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,lower,55.0,75.0,31.424625574934055,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,higher,65.0,85.0,31.424625574934055,UNRELIABLE
+Logistic Regression,LIME,176,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,31.424625574934055,UNRELIABLE
+Logistic Regression,SHAP,38,genuine,class_0,equal,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,provisional,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,lower,55.0,75.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,higher,65.0,85.0,,INCOMPLETE
+Logistic Regression,SHAP,38,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,equal,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,provisional,60.0,80.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,lower,55.0,75.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,higher,65.0,85.0,,INCOMPLETE
+Logistic Regression,SHAP,38,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,equal,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,provisional,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,lower,55.0,75.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,higher,65.0,85.0,,INCOMPLETE
+Logistic Regression,LIME,38,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,equal,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,provisional,60.0,80.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,lower,55.0,75.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,higher,65.0,85.0,,INCOMPLETE
+Logistic Regression,LIME,38,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+Logistic Regression,SHAP,94,genuine,class_1,equal,60.0,80.0,89.85159932272919,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,emphasize Fidelity,60.0,80.0,88.06177641512382,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,emphasize Stability,60.0,80.0,92.21838735742789,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,emphasize Consistency,60.0,80.0,85.11784619695753,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,emphasize Robustness,60.0,80.0,91.47128715208984,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,92.3886994920469,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,provisional,60.0,80.0,89.85159932272919,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,lower,55.0,75.0,89.85159932272919,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,higher,65.0,85.0,89.85159932272919,TRUST
+Logistic Regression,SHAP,94,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,89.85159932272919,TRUST
+Logistic Regression,SHAP,94,shuffled attributions,class_1,equal,60.0,80.0,21.62004309555844,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,26.24250484914136,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,emphasize Stability,60.0,80.0,19.786381637390168,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,22.747286449402036,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,23.10901022018981,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,16.21503232166883,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,provisional,60.0,80.0,21.62004309555844,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,lower,55.0,75.0,21.62004309555844,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,higher,65.0,85.0,21.62004309555844,UNRELIABLE
+Logistic Regression,SHAP,94,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,21.62004309555844,UNRELIABLE
+Logistic Regression,LIME,94,genuine,class_1,equal,60.0,80.0,95.98804280461928,TRUST
+Logistic Regression,LIME,94,genuine,class_1,emphasize Fidelity,60.0,80.0,93.48828485071719,TRUST
+Logistic Regression,LIME,94,genuine,class_1,emphasize Stability,60.0,80.0,96.94567852495531,TRUST
+Logistic Regression,LIME,94,genuine,class_1,emphasize Consistency,60.0,80.0,95.76300877529046,TRUST
+Logistic Regression,LIME,94,genuine,class_1,emphasize Robustness,60.0,80.0,96.7522097686689,TRUST
+Logistic Regression,LIME,94,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,96.99103210346445,TRUST
+Logistic Regression,LIME,94,genuine,class_1,provisional,60.0,80.0,95.98804280461928,TRUST
+Logistic Regression,LIME,94,genuine,class_1,lower,55.0,75.0,95.98804280461928,TRUST
+Logistic Regression,LIME,94,genuine,class_1,higher,65.0,85.0,95.98804280461928,TRUST
+Logistic Regression,LIME,94,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,95.98804280461928,TRUST
+Logistic Regression,LIME,94,shuffled attributions,class_1,equal,60.0,80.0,29.87135698977098,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,35.659012247822744,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,emphasize Stability,60.0,80.0,29.636614816513827,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,29.30956721430647,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,32.34807292788363,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,22.403517742328233,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,provisional,60.0,80.0,29.87135698977098,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,lower,55.0,75.0,29.87135698977098,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,higher,65.0,85.0,29.87135698977098,UNRELIABLE
+Logistic Regression,LIME,94,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,29.87135698977098,UNRELIABLE
+Logistic Regression,SHAP,173,genuine,class_2,equal,60.0,80.0,93.7247021197579,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,emphasize Fidelity,60.0,80.0,92.13418593047777,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,emphasize Stability,60.0,80.0,95.13845695342008,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,emphasize Consistency,60.0,80.0,91.669872599465,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,emphasize Robustness,60.0,80.0,94.38746852560823,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,95.29352658981843,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,provisional,60.0,80.0,93.7247021197579,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,lower,55.0,75.0,93.7247021197579,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,higher,65.0,85.0,93.7247021197579,TRUST
+Logistic Regression,SHAP,173,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,93.7247021197579,TRUST
+Logistic Regression,SHAP,173,shuffled attributions,class_2,equal,60.0,80.0,40.21610684763204,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,37.991750465394354,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,emphasize Stability,60.0,80.0,44.455415199392206,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,43.64761729167051,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,43.26117114597908,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,31.724580135724022,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,provisional,60.0,80.0,40.21610684763204,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,lower,55.0,75.0,40.21610684763204,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,higher,65.0,85.0,40.21610684763204,UNRELIABLE
+Logistic Regression,SHAP,173,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,40.21610684763204,UNRELIABLE
+Logistic Regression,LIME,173,genuine,class_2,equal,60.0,80.0,93.74285634703516,TRUST
+Logistic Regression,LIME,173,genuine,class_2,emphasize Fidelity,60.0,80.0,92.8346147877489,TRUST
+Logistic Regression,LIME,173,genuine,class_2,emphasize Stability,60.0,80.0,95.24286593863232,TRUST
+Logistic Regression,LIME,173,genuine,class_2,emphasize Consistency,60.0,80.0,90.15444462234217,TRUST
+Logistic Regression,LIME,173,genuine,class_2,emphasize Robustness,60.0,80.0,95.17521412617602,TRUST
+Logistic Regression,LIME,173,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,95.30714226027636,TRUST
+Logistic Regression,LIME,173,genuine,class_2,provisional,60.0,80.0,93.74285634703516,TRUST
+Logistic Regression,LIME,173,genuine,class_2,lower,55.0,75.0,93.74285634703516,TRUST
+Logistic Regression,LIME,173,genuine,class_2,higher,65.0,85.0,93.74285634703516,TRUST
+Logistic Regression,LIME,173,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,93.74285634703516,TRUST
+Logistic Regression,LIME,173,shuffled attributions,class_2,equal,60.0,80.0,27.56142558877359,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,27.88260765311865,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,emphasize Stability,60.0,80.0,31.882214711847666,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,27.755026957099915,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,29.616209430221524,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,20.671069191580195,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,provisional,60.0,80.0,27.56142558877359,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,lower,55.0,75.0,27.56142558877359,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,higher,65.0,85.0,27.56142558877359,UNRELIABLE
+Logistic Regression,LIME,173,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,27.56142558877359,UNRELIABLE
+Random Forest,SHAP,10,genuine,class_0,equal,60.0,80.0,96.21378730071194,TRUST
+Random Forest,SHAP,10,genuine,class_0,emphasize Fidelity,60.0,80.0,94.07310956297528,TRUST
+Random Forest,SHAP,10,genuine,class_0,emphasize Stability,60.0,80.0,97.10026495201868,TRUST
+Random Forest,SHAP,10,genuine,class_0,emphasize Consistency,60.0,80.0,95.89449835812309,TRUST
+Random Forest,SHAP,10,genuine,class_0,emphasize Robustness,60.0,80.0,96.84072315490869,TRUST
+Random Forest,SHAP,10,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,97.16034047553396,TRUST
+Random Forest,SHAP,10,genuine,class_0,provisional,60.0,80.0,96.21378730071194,TRUST
+Random Forest,SHAP,10,genuine,class_0,lower,55.0,75.0,96.21378730071194,TRUST
+Random Forest,SHAP,10,genuine,class_0,higher,65.0,85.0,96.21378730071194,TRUST
+Random Forest,SHAP,10,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,96.21378730071194,TRUST
+Random Forest,SHAP,10,shuffled attributions,class_0,equal,60.0,80.0,30.744263227057612,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,33.486661366300325,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,emphasize Stability,60.0,80.0,32.609347437457636,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,32.91679964460727,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,31.650310266629596,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,23.058197420293205,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,provisional,60.0,80.0,30.744263227057612,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,lower,55.0,75.0,30.744263227057612,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,higher,65.0,85.0,30.744263227057612,UNRELIABLE
+Random Forest,SHAP,10,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,30.744263227057612,UNRELIABLE
+Random Forest,LIME,10,genuine,class_0,equal,60.0,80.0,85.99255887840013,TRUST
+Random Forest,LIME,10,genuine,class_0,emphasize Fidelity,60.0,80.0,80.33795103542019,TRUST
+Random Forest,LIME,10,genuine,class_0,emphasize Stability,60.0,80.0,89.12888236809513,TRUST
+Random Forest,LIME,10,genuine,class_0,emphasize Consistency,60.0,80.0,82.86046872405683,TRUST
+Random Forest,LIME,10,genuine,class_0,emphasize Robustness,60.0,80.0,88.14107310562841,TRUST
+Random Forest,LIME,10,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,89.4944191588001,TRUST
+Random Forest,LIME,10,genuine,class_0,provisional,60.0,80.0,85.99255887840013,TRUST
+Random Forest,LIME,10,genuine,class_0,lower,55.0,75.0,85.99255887840013,TRUST
+Random Forest,LIME,10,genuine,class_0,higher,65.0,85.0,85.99255887840013,TRUST
+Random Forest,LIME,10,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,85.99255887840013,VERIFY
+Random Forest,LIME,10,shuffled attributions,class_0,equal,60.0,80.0,33.84300526245882,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,42.7158380728275,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,emphasize Stability,60.0,80.0,33.677930355341154,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,33.55796587141409,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,33.88103806586724,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,25.382253946844113,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,provisional,60.0,80.0,33.84300526245882,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,lower,55.0,75.0,33.84300526245882,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,higher,65.0,85.0,33.84300526245882,UNRELIABLE
+Random Forest,LIME,10,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,33.84300526245882,UNRELIABLE
+Random Forest,SHAP,100,genuine,class_1,equal,60.0,80.0,88.08666946081942,TRUST
+Random Forest,SHAP,100,genuine,class_1,emphasize Fidelity,60.0,80.0,85.98090095648595,TRUST
+Random Forest,SHAP,100,genuine,class_1,emphasize Stability,60.0,80.0,90.61755264066265,TRUST
+Random Forest,SHAP,100,genuine,class_1,emphasize Consistency,60.0,80.0,84.1791427405997,TRUST
+Random Forest,SHAP,100,genuine,class_1,emphasize Robustness,60.0,80.0,88.59074887073423,TRUST
+Random Forest,SHAP,100,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,91.06500209561457,TRUST
+Random Forest,SHAP,100,genuine,class_1,provisional,60.0,80.0,88.08666946081942,TRUST
+Random Forest,SHAP,100,genuine,class_1,lower,55.0,75.0,88.08666946081942,TRUST
+Random Forest,SHAP,100,genuine,class_1,higher,65.0,85.0,88.08666946081942,TRUST
+Random Forest,SHAP,100,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,88.08666946081942,TRUST
+Random Forest,SHAP,100,shuffled attributions,class_1,equal,60.0,80.0,28.409035516845933,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,33.46969032577666,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,emphasize Stability,60.0,80.0,28.716000767741807,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,30.475608065073395,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,28.077101788003343,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,21.306776637634446,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,provisional,60.0,80.0,28.409035516845933,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,lower,55.0,75.0,28.409035516845933,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,higher,65.0,85.0,28.409035516845933,UNRELIABLE
+Random Forest,SHAP,100,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,28.409035516845933,UNRELIABLE
+Random Forest,LIME,100,genuine,class_1,equal,60.0,80.0,89.05503799039036,TRUST
+Random Forest,LIME,100,genuine,class_1,emphasize Fidelity,60.0,80.0,86.37009104180636,TRUST
+Random Forest,LIME,100,genuine,class_1,emphasize Stability,60.0,80.0,91.52334157433,TRUST
+Random Forest,LIME,100,genuine,class_1,emphasize Consistency,60.0,80.0,84.94913958682936,TRUST
+Random Forest,LIME,100,genuine,class_1,emphasize Robustness,60.0,80.0,90.64133925619329,TRUST
+Random Forest,LIME,100,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,91.79127849279277,TRUST
+Random Forest,LIME,100,genuine,class_1,provisional,60.0,80.0,89.05503799039036,TRUST
+Random Forest,LIME,100,genuine,class_1,lower,55.0,75.0,89.05503799039036,TRUST
+Random Forest,LIME,100,genuine,class_1,higher,65.0,85.0,89.05503799039036,TRUST
+Random Forest,LIME,100,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,89.05503799039036,TRUST
+Random Forest,LIME,100,shuffled attributions,class_1,equal,60.0,80.0,25.489639114676976,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,29.669619534162724,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,emphasize Stability,60.0,80.0,26.790609745406574,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,24.55099154754476,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,27.319745410263096,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,19.117229336007732,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,provisional,60.0,80.0,25.489639114676976,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,lower,55.0,75.0,25.489639114676976,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,higher,65.0,85.0,25.489639114676976,UNRELIABLE
+Random Forest,LIME,100,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,25.489639114676976,UNRELIABLE
+Random Forest,SHAP,176,genuine,class_2,equal,60.0,80.0,95.05659891635473,TRUST
+Random Forest,SHAP,176,genuine,class_2,emphasize Fidelity,60.0,80.0,92.33599303827444,TRUST
+Random Forest,SHAP,176,genuine,class_2,emphasize Stability,60.0,80.0,96.13909118141538,TRUST
+Random Forest,SHAP,176,genuine,class_2,emphasize Consistency,60.0,80.0,94.68047804301547,TRUST
+Random Forest,SHAP,176,genuine,class_2,emphasize Robustness,60.0,80.0,95.83498313180228,TRUST
+Random Forest,SHAP,176,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,96.29244918726604,TRUST
+Random Forest,SHAP,176,genuine,class_2,provisional,60.0,80.0,95.05659891635473,TRUST
+Random Forest,SHAP,176,genuine,class_2,lower,55.0,75.0,95.05659891635473,TRUST
+Random Forest,SHAP,176,genuine,class_2,higher,65.0,85.0,95.05659891635473,TRUST
+Random Forest,SHAP,176,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,95.05659891635473,TRUST
+Random Forest,SHAP,176,shuffled attributions,class_2,equal,60.0,80.0,37.942477172336545,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,43.711714876108175,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,emphasize Stability,60.0,80.0,40.260463891397436,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,38.3937901380368,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,38.889559076887906,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,28.456857879252407,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,provisional,60.0,80.0,37.942477172336545,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,lower,55.0,75.0,37.942477172336545,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,higher,65.0,85.0,37.942477172336545,UNRELIABLE
+Random Forest,SHAP,176,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,37.942477172336545,UNRELIABLE
+Random Forest,LIME,176,genuine,class_2,equal,60.0,80.0,92.93338262968182,TRUST
+Random Forest,LIME,176,genuine,class_2,emphasize Fidelity,60.0,80.0,91.3712697592622,TRUST
+Random Forest,LIME,176,genuine,class_2,emphasize Stability,60.0,80.0,94.43988434894986,TRUST
+Random Forest,LIME,176,genuine,class_2,emphasize Consistency,60.0,80.0,90.47869429771647,TRUST
+Random Forest,LIME,176,genuine,class_2,emphasize Robustness,60.0,80.0,93.67702777021918,TRUST
+Random Forest,LIME,176,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,94.70003697226136,TRUST
+Random Forest,LIME,176,genuine,class_2,provisional,60.0,80.0,92.93338262968182,TRUST
+Random Forest,LIME,176,genuine,class_2,lower,55.0,75.0,92.93338262968182,TRUST
+Random Forest,LIME,176,genuine,class_2,higher,65.0,85.0,92.93338262968182,TRUST
+Random Forest,LIME,176,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,92.93338262968182,TRUST
+Random Forest,LIME,176,shuffled attributions,class_2,equal,60.0,80.0,26.17236793540258,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,29.758006637802666,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,emphasize Stability,60.0,80.0,27.13200086330909,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,26.176147929127758,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,28.16640829522144,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,19.629275951551932,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,provisional,60.0,80.0,26.17236793540258,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,lower,55.0,75.0,26.17236793540258,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,higher,65.0,85.0,26.17236793540258,UNRELIABLE
+Random Forest,LIME,176,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,26.17236793540258,UNRELIABLE
+Random Forest,SHAP,38,genuine,class_0,equal,60.0,80.0,83.15878562209443,TRUST
+Random Forest,SHAP,38,genuine,class_0,emphasize Fidelity,60.0,80.0,85.21546939287465,TRUST
+Random Forest,SHAP,38,genuine,class_0,emphasize Stability,60.0,80.0,87.17768260861776,TRUST
+Random Forest,SHAP,38,genuine,class_0,emphasize Consistency,60.0,80.0,80.14783170252501,TRUST
+Random Forest,SHAP,38,genuine,class_0,emphasize Robustness,60.0,80.0,84.21718852321717,TRUST
+Random Forest,SHAP,38,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,79.03575588323748,VERIFY
+Random Forest,SHAP,38,genuine,class_0,provisional,60.0,80.0,83.15878562209443,TRUST
+Random Forest,SHAP,38,genuine,class_0,lower,55.0,75.0,83.15878562209443,TRUST
+Random Forest,SHAP,38,genuine,class_0,higher,65.0,85.0,83.15878562209443,VERIFY
+Random Forest,SHAP,38,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,83.15878562209443,VERIFY
+Random Forest,SHAP,38,shuffled attributions,class_0,equal,60.0,80.0,29.054955809160866,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,31.541829117712982,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,emphasize Stability,60.0,80.0,29.087214337883555,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,32.816984222011456,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,30.037534511325685,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,21.791216856870648,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,provisional,60.0,80.0,29.054955809160866,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,lower,55.0,75.0,29.054955809160866,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,higher,65.0,85.0,29.054955809160866,UNRELIABLE
+Random Forest,SHAP,38,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,29.054955809160866,UNRELIABLE
+Random Forest,LIME,38,genuine,class_0,equal,60.0,80.0,94.7815076388349,TRUST
+Random Forest,LIME,38,genuine,class_0,emphasize Fidelity,60.0,80.0,93.4260447429536,TRUST
+Random Forest,LIME,38,genuine,class_0,emphasize Stability,60.0,80.0,95.84729912979755,TRUST
+Random Forest,LIME,38,genuine,class_0,emphasize Consistency,60.0,80.0,93.13261794021848,TRUST
+Random Forest,LIME,38,genuine,class_0,emphasize Robustness,60.0,80.0,95.41544565207863,TRUST
+Random Forest,LIME,38,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,96.08613072912617,TRUST
+Random Forest,LIME,38,genuine,class_0,provisional,60.0,80.0,94.7815076388349,TRUST
+Random Forest,LIME,38,genuine,class_0,lower,55.0,75.0,94.7815076388349,TRUST
+Random Forest,LIME,38,genuine,class_0,higher,65.0,85.0,94.7815076388349,TRUST
+Random Forest,LIME,38,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,94.7815076388349,TRUST
+Random Forest,LIME,38,shuffled attributions,class_0,equal,60.0,80.0,34.441274861014705,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,35.40068763429035,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,emphasize Stability,60.0,80.0,37.06214491642719,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,37.42168745450635,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,36.49089815408859,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,25.830956145761018,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,provisional,60.0,80.0,34.441274861014705,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,lower,55.0,75.0,34.441274861014705,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,higher,65.0,85.0,34.441274861014705,UNRELIABLE
+Random Forest,LIME,38,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,34.441274861014705,UNRELIABLE
+Random Forest,SHAP,94,genuine,class_1,equal,60.0,80.0,89.33188632603579,TRUST
+Random Forest,SHAP,94,genuine,class_1,emphasize Fidelity,60.0,80.0,88.65148182356485,TRUST
+Random Forest,SHAP,94,genuine,class_1,emphasize Stability,60.0,80.0,91.89132385116142,TRUST
+Random Forest,SHAP,94,genuine,class_1,emphasize Consistency,60.0,80.0,84.57892806735026,TRUST
+Random Forest,SHAP,94,genuine,class_1,emphasize Robustness,60.0,80.0,89.5387831435755,TRUST
+Random Forest,SHAP,94,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,91.99891474452683,TRUST
+Random Forest,SHAP,94,genuine,class_1,provisional,60.0,80.0,89.33188632603579,TRUST
+Random Forest,SHAP,94,genuine,class_1,lower,55.0,75.0,89.33188632603579,TRUST
+Random Forest,SHAP,94,genuine,class_1,higher,65.0,85.0,89.33188632603579,TRUST
+Random Forest,SHAP,94,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,89.33188632603579,TRUST
+Random Forest,SHAP,94,shuffled attributions,class_1,equal,60.0,80.0,29.39985194021696,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,35.63517358904074,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,emphasize Stability,60.0,80.0,26.881880215718457,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,32.49014080129027,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,29.942176139872593,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,22.049888955162718,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,provisional,60.0,80.0,29.39985194021696,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,lower,55.0,75.0,29.39985194021696,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,higher,65.0,85.0,29.39985194021696,UNRELIABLE
+Random Forest,SHAP,94,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,29.39985194021696,UNRELIABLE
+Random Forest,LIME,94,genuine,class_1,equal,60.0,80.0,89.04028547204145,TRUST
+Random Forest,LIME,94,genuine,class_1,emphasize Fidelity,60.0,80.0,85.90045037068704,TRUST
+Random Forest,LIME,94,genuine,class_1,emphasize Stability,60.0,80.0,91.43624665430359,TRUST
+Random Forest,LIME,94,genuine,class_1,emphasize Consistency,60.0,80.0,85.54218936949694,TRUST
+Random Forest,LIME,94,genuine,class_1,emphasize Robustness,60.0,80.0,90.54232686168858,TRUST
+Random Forest,LIME,94,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,91.78021410403109,TRUST
+Random Forest,LIME,94,genuine,class_1,provisional,60.0,80.0,89.04028547204145,TRUST
+Random Forest,LIME,94,genuine,class_1,lower,55.0,75.0,89.04028547204145,TRUST
+Random Forest,LIME,94,genuine,class_1,higher,65.0,85.0,89.04028547204145,TRUST
+Random Forest,LIME,94,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,89.04028547204145,TRUST
+Random Forest,LIME,94,shuffled attributions,class_1,equal,60.0,80.0,33.66565595484584,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,41.620090493632674,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,emphasize Stability,60.0,80.0,32.36816399134273,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,33.328724129996736,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,35.76205919312265,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,25.249241966134374,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,provisional,60.0,80.0,33.66565595484584,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,lower,55.0,75.0,33.66565595484584,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,higher,65.0,85.0,33.66565595484584,UNRELIABLE
+Random Forest,LIME,94,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,33.66565595484584,UNRELIABLE
+Random Forest,SHAP,173,genuine,class_2,equal,60.0,80.0,94.94567592923751,TRUST
+Random Forest,SHAP,173,genuine,class_2,emphasize Fidelity,60.0,80.0,91.84580319257881,TRUST
+Random Forest,SHAP,173,genuine,class_2,emphasize Stability,60.0,80.0,96.1629272237031,TRUST
+Random Forest,SHAP,173,genuine,class_2,emphasize Consistency,60.0,80.0,94.81487279120051,TRUST
+Random Forest,SHAP,173,genuine,class_2,emphasize Robustness,60.0,80.0,95.69551949177696,TRUST
+Random Forest,SHAP,173,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,96.20925694692812,TRUST
+Random Forest,SHAP,173,genuine,class_2,provisional,60.0,80.0,94.94567592923751,TRUST
+Random Forest,SHAP,173,genuine,class_2,lower,55.0,75.0,94.94567592923751,TRUST
+Random Forest,SHAP,173,genuine,class_2,higher,65.0,85.0,94.94567592923751,TRUST
+Random Forest,SHAP,173,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,94.94567592923751,TRUST
+Random Forest,SHAP,173,shuffled attributions,class_2,equal,60.0,80.0,36.221266767580055,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,35.951439833105375,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,emphasize Stability,60.0,80.0,41.19362757267662,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,37.72827902551355,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,39.06703733091966,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,27.165950075685036,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,provisional,60.0,80.0,36.221266767580055,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,lower,55.0,75.0,36.221266767580055,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,higher,65.0,85.0,36.221266767580055,UNRELIABLE
+Random Forest,SHAP,173,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,36.221266767580055,UNRELIABLE
+Random Forest,LIME,173,genuine,class_2,equal,60.0,80.0,91.91434734944129,TRUST
+Random Forest,LIME,173,genuine,class_2,emphasize Fidelity,60.0,80.0,89.3954253176088,TRUST
+Random Forest,LIME,173,genuine,class_2,emphasize Stability,60.0,80.0,93.64864505917296,TRUST
+Random Forest,LIME,173,genuine,class_2,emphasize Consistency,60.0,80.0,89.84801026799471,TRUST
+Random Forest,LIME,173,genuine,class_2,emphasize Robustness,60.0,80.0,92.74389559034898,TRUST
+Random Forest,LIME,173,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,93.93576051208098,TRUST
+Random Forest,LIME,173,genuine,class_2,provisional,60.0,80.0,91.91434734944129,TRUST
+Random Forest,LIME,173,genuine,class_2,lower,55.0,75.0,91.91434734944129,TRUST
+Random Forest,LIME,173,genuine,class_2,higher,65.0,85.0,91.91434734944129,TRUST
+Random Forest,LIME,173,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,91.91434734944129,TRUST
+Random Forest,LIME,173,shuffled attributions,class_2,equal,60.0,80.0,24.527128167478214,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,26.296428682414795,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,emphasize Stability,60.0,80.0,29.15882211362758,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,23.03295080775455,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,25.752093107985473,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,18.395346125608658,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,provisional,60.0,80.0,24.527128167478214,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,lower,55.0,75.0,24.527128167478214,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,higher,65.0,85.0,24.527128167478214,UNRELIABLE
+Random Forest,LIME,173,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,24.527128167478214,UNRELIABLE
+XGBoost,SHAP,10,genuine,class_0,equal,60.0,80.0,95.32301402558501,TRUST
+XGBoost,SHAP,10,genuine,class_0,emphasize Fidelity,60.0,80.0,91.47905911262922,TRUST
+XGBoost,SHAP,10,genuine,class_0,emphasize Stability,60.0,80.0,96.45071631809573,TRUST
+XGBoost,SHAP,10,genuine,class_0,emphasize Consistency,60.0,80.0,95.77343862846281,TRUST
+XGBoost,SHAP,10,genuine,class_0,emphasize Robustness,60.0,80.0,96.4195955495485,TRUST
+XGBoost,SHAP,10,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,96.49226051918876,TRUST
+XGBoost,SHAP,10,genuine,class_0,provisional,60.0,80.0,95.32301402558501,TRUST
+XGBoost,SHAP,10,genuine,class_0,lower,55.0,75.0,95.32301402558501,TRUST
+XGBoost,SHAP,10,genuine,class_0,higher,65.0,85.0,95.32301402558501,TRUST
+XGBoost,SHAP,10,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,95.32301402558501,TRUST
+XGBoost,SHAP,10,shuffled attributions,class_0,equal,60.0,80.0,24.464950611335535,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,29.45582019693133,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,emphasize Stability,60.0,80.0,25.687629426865367,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,24.56515723244791,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,24.267433241931407,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,18.34871295850165,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,provisional,60.0,80.0,24.464950611335535,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,lower,55.0,75.0,24.464950611335535,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,higher,65.0,85.0,24.464950611335535,UNRELIABLE
+XGBoost,SHAP,10,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,24.464950611335535,UNRELIABLE
+XGBoost,LIME,10,genuine,class_0,equal,60.0,80.0,87.24730948934348,TRUST
+XGBoost,LIME,10,genuine,class_0,emphasize Fidelity,60.0,80.0,82.14898272075783,TRUST
+XGBoost,LIME,10,genuine,class_0,emphasize Stability,60.0,80.0,89.56740971514601,TRUST
+XGBoost,LIME,10,genuine,class_0,emphasize Consistency,60.0,80.0,85.50105293184559,TRUST
+XGBoost,LIME,10,genuine,class_0,emphasize Robustness,60.0,80.0,88.58361996196032,TRUST
+XGBoost,LIME,10,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,90.43548211700761,TRUST
+XGBoost,LIME,10,genuine,class_0,provisional,60.0,80.0,87.24730948934348,TRUST
+XGBoost,LIME,10,genuine,class_0,lower,55.0,75.0,87.24730948934348,TRUST
+XGBoost,LIME,10,genuine,class_0,higher,65.0,85.0,87.24730948934348,TRUST
+XGBoost,LIME,10,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,87.24730948934348,TRUST
+XGBoost,LIME,10,shuffled attributions,class_0,equal,60.0,80.0,27.658927281691888,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,36.93536127943026,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,emphasize Stability,60.0,80.0,26.915961122309362,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,27.37724710097133,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,26.321871444479555,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,20.74419546126891,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,provisional,60.0,80.0,27.658927281691888,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,lower,55.0,75.0,27.658927281691888,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,higher,65.0,85.0,27.658927281691888,UNRELIABLE
+XGBoost,LIME,10,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,27.658927281691888,UNRELIABLE
+XGBoost,SHAP,100,genuine,class_1,equal,60.0,80.0,87.3288694086421,TRUST
+XGBoost,SHAP,100,genuine,class_1,emphasize Fidelity,60.0,80.0,85.17004977856872,TRUST
+XGBoost,SHAP,100,genuine,class_1,emphasize Stability,60.0,80.0,89.64947321596664,TRUST
+XGBoost,SHAP,100,genuine,class_1,emphasize Consistency,60.0,80.0,82.87726922063167,TRUST
+XGBoost,SHAP,100,genuine,class_1,emphasize Robustness,60.0,80.0,88.45090277156189,TRUST
+XGBoost,SHAP,100,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,90.49665205648158,TRUST
+XGBoost,SHAP,100,genuine,class_1,provisional,60.0,80.0,87.3288694086421,TRUST
+XGBoost,SHAP,100,genuine,class_1,lower,55.0,75.0,87.3288694086421,TRUST
+XGBoost,SHAP,100,genuine,class_1,higher,65.0,85.0,87.3288694086421,TRUST
+XGBoost,SHAP,100,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,87.3288694086421,TRUST
+XGBoost,SHAP,100,shuffled attributions,class_1,equal,60.0,80.0,20.720618064458936,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,26.717215424852398,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,emphasize Stability,60.0,80.0,20.003306963121947,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,21.829020566912682,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,19.513083819063432,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,15.540463548344196,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,provisional,60.0,80.0,20.720618064458936,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,lower,55.0,75.0,20.720618064458936,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,higher,65.0,85.0,20.720618064458936,UNRELIABLE
+XGBoost,SHAP,100,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,20.720618064458936,UNRELIABLE
+XGBoost,LIME,100,genuine,class_1,equal,60.0,80.0,83.64861337712115,TRUST
+XGBoost,LIME,100,genuine,class_1,emphasize Fidelity,60.0,80.0,76.5248858372934,VERIFY
+XGBoost,LIME,100,genuine,class_1,emphasize Stability,60.0,80.0,87.09678576091522,TRUST
+XGBoost,LIME,100,genuine,class_1,emphasize Consistency,60.0,80.0,80.7246811059607,TRUST
+XGBoost,LIME,100,genuine,class_1,emphasize Robustness,60.0,80.0,86.16025414859553,TRUST
+XGBoost,LIME,100,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,87.73646003284085,TRUST
+XGBoost,LIME,100,genuine,class_1,provisional,60.0,80.0,83.64861337712115,TRUST
+XGBoost,LIME,100,genuine,class_1,lower,55.0,75.0,83.64861337712115,TRUST
+XGBoost,LIME,100,genuine,class_1,higher,65.0,85.0,83.64861337712115,VERIFY
+XGBoost,LIME,100,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,83.64861337712115,VERIFY
+XGBoost,LIME,100,shuffled attributions,class_1,equal,60.0,80.0,17.999309195413883,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,18.930551131591038,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,emphasize Stability,60.0,80.0,19.231022989454736,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,18.629119487320317,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,19.7063704721429,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,13.499481896560411,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,provisional,60.0,80.0,17.999309195413883,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,lower,55.0,75.0,17.999309195413883,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,higher,65.0,85.0,17.999309195413883,UNRELIABLE
+XGBoost,LIME,100,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,17.999309195413883,UNRELIABLE
+XGBoost,SHAP,176,genuine,class_2,equal,60.0,80.0,94.3695111367522,TRUST
+XGBoost,SHAP,176,genuine,class_2,emphasize Fidelity,60.0,80.0,91.42555600775052,TRUST
+XGBoost,SHAP,176,genuine,class_2,emphasize Stability,60.0,80.0,95.72861619241799,TRUST
+XGBoost,SHAP,176,genuine,class_2,emphasize Consistency,60.0,80.0,93.45618755839749,TRUST
+XGBoost,SHAP,176,genuine,class_2,emphasize Robustness,60.0,80.0,95.4600625726308,TRUST
+XGBoost,SHAP,176,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,95.77713335256414,TRUST
+XGBoost,SHAP,176,genuine,class_2,provisional,60.0,80.0,94.3695111367522,TRUST
+XGBoost,SHAP,176,genuine,class_2,lower,55.0,75.0,94.3695111367522,TRUST
+XGBoost,SHAP,176,genuine,class_2,higher,65.0,85.0,94.3695111367522,TRUST
+XGBoost,SHAP,176,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,94.3695111367522,TRUST
+XGBoost,SHAP,176,shuffled attributions,class_2,equal,60.0,80.0,27.599629255354706,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,37.03017703583441,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,emphasize Stability,60.0,80.0,26.03150211516814,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,26.029105581924156,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,26.645139602330794,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,22.26222194151603,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,provisional,60.0,80.0,27.599629255354706,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,lower,55.0,75.0,27.599629255354706,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,higher,65.0,85.0,27.599629255354706,UNRELIABLE
+XGBoost,SHAP,176,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,27.599629255354706,UNRELIABLE
+XGBoost,LIME,176,genuine,class_2,equal,60.0,80.0,90.22130380025422,TRUST
+XGBoost,LIME,176,genuine,class_2,emphasize Fidelity,60.0,80.0,86.2598836820608,TRUST
+XGBoost,LIME,176,genuine,class_2,emphasize Stability,60.0,80.0,92.14660420409204,TRUST
+XGBoost,LIME,176,genuine,class_2,emphasize Consistency,60.0,80.0,88.66056790979124,TRUST
+XGBoost,LIME,176,genuine,class_2,emphasize Robustness,60.0,80.0,91.37348535513631,TRUST
+XGBoost,LIME,176,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,92.66597785019066,TRUST
+XGBoost,LIME,176,genuine,class_2,provisional,60.0,80.0,90.22130380025422,TRUST
+XGBoost,LIME,176,genuine,class_2,lower,55.0,75.0,90.22130380025422,TRUST
+XGBoost,LIME,176,genuine,class_2,higher,65.0,85.0,90.22130380025422,TRUST
+XGBoost,LIME,176,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,90.22130380025422,TRUST
+XGBoost,LIME,176,shuffled attributions,class_2,equal,60.0,80.0,29.620511543532153,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,43.142384865149545,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,emphasize Stability,60.0,80.0,26.94891379180133,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,26.69808245419678,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,29.097792948863983,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,22.215383657649113,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,provisional,60.0,80.0,29.620511543532153,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,lower,55.0,75.0,29.620511543532153,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,higher,65.0,85.0,29.620511543532153,UNRELIABLE
+XGBoost,LIME,176,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,29.620511543532153,UNRELIABLE
+XGBoost,SHAP,38,genuine,class_0,equal,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,provisional,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,lower,55.0,75.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,higher,65.0,85.0,,INCOMPLETE
+XGBoost,SHAP,38,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,equal,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,provisional,60.0,80.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,lower,55.0,75.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,higher,65.0,85.0,,INCOMPLETE
+XGBoost,SHAP,38,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,equal,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,provisional,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,lower,55.0,75.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,higher,65.0,85.0,,INCOMPLETE
+XGBoost,LIME,38,genuine,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,equal,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,emphasize Fidelity,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,emphasize Stability,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,emphasize Consistency,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,emphasize Robustness,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,emphasize Manipulation Resistance,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,provisional,60.0,80.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,lower,55.0,75.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,higher,65.0,85.0,,INCOMPLETE
+XGBoost,LIME,38,shuffled attributions,class_0,calibration proposal,63.343067138127594,86.04426258199153,,INCOMPLETE
+XGBoost,SHAP,94,genuine,class_1,equal,60.0,80.0,88.19804794743766,TRUST
+XGBoost,SHAP,94,genuine,class_1,emphasize Fidelity,60.0,80.0,85.00700564468788,TRUST
+XGBoost,SHAP,94,genuine,class_1,emphasize Stability,60.0,80.0,91.10919739856614,TRUST
+XGBoost,SHAP,94,genuine,class_1,emphasize Consistency,60.0,80.0,83.71484610394238,TRUST
+XGBoost,SHAP,94,genuine,class_1,emphasize Robustness,60.0,80.0,90.01065462941361,TRUST
+XGBoost,SHAP,94,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,91.14853596057824,TRUST
+XGBoost,SHAP,94,genuine,class_1,provisional,60.0,80.0,88.19804794743766,TRUST
+XGBoost,SHAP,94,genuine,class_1,lower,55.0,75.0,88.19804794743766,TRUST
+XGBoost,SHAP,94,genuine,class_1,higher,65.0,85.0,88.19804794743766,TRUST
+XGBoost,SHAP,94,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,88.19804794743766,TRUST
+XGBoost,SHAP,94,shuffled attributions,class_1,equal,60.0,80.0,25.723772868701662,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,34.901414830424294,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,emphasize Stability,60.0,80.0,21.357103962314874,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,26.653046825798825,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,26.414469073444064,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,19.292829651526244,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,provisional,60.0,80.0,25.723772868701662,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,lower,55.0,75.0,25.723772868701662,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,higher,65.0,85.0,25.723772868701662,UNRELIABLE
+XGBoost,SHAP,94,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,25.723772868701662,UNRELIABLE
+XGBoost,LIME,94,genuine,class_1,equal,60.0,80.0,86.34475192724871,TRUST
+XGBoost,LIME,94,genuine,class_1,emphasize Fidelity,60.0,80.0,81.85079205062682,TRUST
+XGBoost,LIME,94,genuine,class_1,emphasize Stability,60.0,80.0,89.06341373887,TRUST
+XGBoost,LIME,94,genuine,class_1,emphasize Consistency,60.0,80.0,82.90641608757076,TRUST
+XGBoost,LIME,94,genuine,class_1,emphasize Robustness,60.0,80.0,88.14457381373941,TRUST
+XGBoost,LIME,94,genuine,class_1,emphasize Manipulation Resistance,60.0,80.0,89.75856394543653,TRUST
+XGBoost,LIME,94,genuine,class_1,provisional,60.0,80.0,86.34475192724871,TRUST
+XGBoost,LIME,94,genuine,class_1,lower,55.0,75.0,86.34475192724871,TRUST
+XGBoost,LIME,94,genuine,class_1,higher,65.0,85.0,86.34475192724871,TRUST
+XGBoost,LIME,94,genuine,class_1,calibration proposal,63.343067138127594,86.04426258199153,86.34475192724871,TRUST
+XGBoost,LIME,94,shuffled attributions,class_1,equal,60.0,80.0,33.68933615572148,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,emphasize Fidelity,60.0,80.0,44.69066910615494,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,emphasize Stability,60.0,80.0,31.67596849887973,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,emphasize Consistency,60.0,80.0,32.48674587710265,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,emphasize Robustness,60.0,80.0,34.32629517967896,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,emphasize Manipulation Resistance,60.0,80.0,25.267002116791105,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,provisional,60.0,80.0,33.68933615572148,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,lower,55.0,75.0,33.68933615572148,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,higher,65.0,85.0,33.68933615572148,UNRELIABLE
+XGBoost,LIME,94,shuffled attributions,class_1,calibration proposal,63.343067138127594,86.04426258199153,33.68933615572148,UNRELIABLE
+XGBoost,SHAP,173,genuine,class_2,equal,60.0,80.0,95.18797948327564,TRUST
+XGBoost,SHAP,173,genuine,class_2,emphasize Fidelity,60.0,80.0,93.85016785768451,TRUST
+XGBoost,SHAP,173,genuine,class_2,emphasize Stability,60.0,80.0,96.39098461245672,TRUST
+XGBoost,SHAP,173,genuine,class_2,emphasize Consistency,60.0,80.0,94.24753949180331,TRUST
+XGBoost,SHAP,173,genuine,class_2,emphasize Robustness,60.0,80.0,95.0602208419769,TRUST
+XGBoost,SHAP,173,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,96.39098461245672,TRUST
+XGBoost,SHAP,173,genuine,class_2,provisional,60.0,80.0,95.18797948327564,TRUST
+XGBoost,SHAP,173,genuine,class_2,lower,55.0,75.0,95.18797948327564,TRUST
+XGBoost,SHAP,173,genuine,class_2,higher,65.0,85.0,95.18797948327564,TRUST
+XGBoost,SHAP,173,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,95.18797948327564,TRUST
+XGBoost,SHAP,173,shuffled attributions,class_2,equal,60.0,80.0,22.564821513165775,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,24.304735236103408,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,emphasize Stability,60.0,80.0,25.042347075038045,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,23.57060508344229,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,22.9828040363708,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,16.92361613487433,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,provisional,60.0,80.0,22.564821513165775,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,lower,55.0,75.0,22.564821513165775,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,higher,65.0,85.0,22.564821513165775,UNRELIABLE
+XGBoost,SHAP,173,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,22.564821513165775,UNRELIABLE
+XGBoost,LIME,173,genuine,class_2,equal,60.0,80.0,89.62844697905825,TRUST
+XGBoost,LIME,173,genuine,class_2,emphasize Fidelity,60.0,80.0,85.08397236633942,TRUST
+XGBoost,LIME,173,genuine,class_2,emphasize Stability,60.0,80.0,91.56241041145945,TRUST
+XGBoost,LIME,173,genuine,class_2,emphasize Consistency,60.0,80.0,88.53708402247244,TRUST
+XGBoost,LIME,173,genuine,class_2,emphasize Robustness,60.0,80.0,90.73743286072626,TRUST
+XGBoost,LIME,173,genuine,class_2,emphasize Manipulation Resistance,60.0,80.0,92.22133523429369,TRUST
+XGBoost,LIME,173,genuine,class_2,provisional,60.0,80.0,89.62844697905825,TRUST
+XGBoost,LIME,173,genuine,class_2,lower,55.0,75.0,89.62844697905825,TRUST
+XGBoost,LIME,173,genuine,class_2,higher,65.0,85.0,89.62844697905825,TRUST
+XGBoost,LIME,173,genuine,class_2,calibration proposal,63.343067138127594,86.04426258199153,89.62844697905825,TRUST
+XGBoost,LIME,173,shuffled attributions,class_2,equal,60.0,80.0,23.73868043685084,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,emphasize Fidelity,60.0,80.0,31.10492366554106,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,emphasize Stability,60.0,80.0,26.615704658056238,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,emphasize Consistency,60.0,80.0,20.00121807115835,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,emphasize Robustness,60.0,80.0,23.16754546186041,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,emphasize Manipulation Resistance,60.0,80.0,17.804010327638128,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,provisional,60.0,80.0,23.73868043685084,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,lower,55.0,75.0,23.73868043685084,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,higher,65.0,85.0,23.73868043685084,UNRELIABLE
+XGBoost,LIME,173,shuffled attributions,class_2,calibration proposal,63.343067138127594,86.04426258199153,23.73868043685084,UNRELIABLE
